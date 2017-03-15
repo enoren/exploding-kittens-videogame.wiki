@@ -1,0 +1,1 @@
+Disclaimer: we do not own exploding kittens, and if, while playing, you get Noped, attacked, or blown up, do not blame us. blame Elan Lee, Matthew Inman, and Shane small. No, they are not dogs. Or cats, or rabbits. They are human beings who made a kickstarter.
